@@ -83,17 +83,6 @@ A forensic analysis platform with a React/TypeScript frontend and a serverless b
 
 <br/>
 
-<h2 align="center">CURRENTLY ON REPEAT</h2>
-
-<div align="center">
-
-<!-- Replace the # below with your actual Spotify track/playlist link -->
-[![Spotify](https://img.shields.io/badge/Spotify-Listen%20on%20Spotify-8b5cf6?style=for-the-badge&logo=spotify&logoColor=white)](#)
-
-</div>
-
-<br/>
-
 <h2 align="center">CONNECT</h2>
 
 <div align="center">
